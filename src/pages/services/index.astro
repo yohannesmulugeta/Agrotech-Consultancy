@@ -1,10 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import StockPhoto from '../../components/StockPhoto.astro';
 import { services } from '../../data/services';
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
 ---
 <BaseLayout title="Our services" description="Explore five agricultural consultancy service categories." path="/services/">
 <section class="pagehero"><div class="wrap"><a class="crumb" href={base+'/'}>Home</a> / Our services<p class="eyebrow">Our expertise</p><h1>Professional support for agricultural businesses.</h1><p>Regulatory, technical and commercial guidance across the agricultural sector.</p></div></section>
-<section class="section wrap service-directory">{services.map((s,i)=><article class="directory-row"><span class="directory-index" aria-hidden="true">{String(i+1).padStart(2,'0')}</span><div><h2>{s.title}</h2><p>{s.description}</p><a class="text-link" href={base+'/services/'+s.slug+'/'}>Explore this service <span aria-hidden="true">↗</span></a></div><a class="directory-contact" href={base+'/contact/?service='+s.slug+'#consultation'}>Discuss requirements <span aria-hidden="true">↗</span></a></article>)}</section>
+<section class="section wrap service-directory">{services.map((s,i)=><article class="directory-row"><figure class="directory-photo"><StockPhoto photo={s.photo} sizes="(max-width: 800px) 100vw, 240px" /></figure><div><h2>{s.title}</h2><p>{s.description}</p><a class="text-link" href={base+'/services/'+s.slug+'/'}>Explore this service <span aria-hidden="true">↗</span></a></div><a class="directory-contact" href={base+'/contact/?service='+s.slug+'#consultation'}>Discuss requirements <span aria-hidden="true">↗</span></a></article>)}</section>
 <section class="wrap"><div class="cta"><div><p class="eyebrow">Contact us</p><h2>Need help choosing a service?</h2><p>Tell us about your business and its requirements.</p></div><a class="button" href={base+'/contact/#consultation'}>Request a consultation <span aria-hidden="true">↗</span></a></div></section>
 </BaseLayout>

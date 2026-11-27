@@ -1,0 +1,8 @@
+---
+import { photos } from '../data/photos';
+interface Props { photo: keyof typeof photos; priority?: boolean; sizes?: string; }
+const {photo,priority=false,sizes='(max-width: 800px) 100vw, 50vw'}=Astro.props;
+const p=photos[photo];
+const url=(w:number)=>'https://images.pexels.com/photos/'+p.id+'/pexels-photo-'+p.id+'.jpeg?auto=compress&cs=tinysrgb&w='+w;
+---
+<img class="stock-photo" src={url(900)} srcset={[480,900,1440].map(w=>url(w)+' '+w+'w').join(', ')} sizes={sizes} alt={p.alt} width="900" height="600" loading={priority?'eager':'lazy'} decoding="async" fetchpriority={priority?'high':'auto'}/>
