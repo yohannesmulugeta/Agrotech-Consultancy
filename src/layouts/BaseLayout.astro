@@ -1,0 +1,37 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+interface Props { title: string; description: string; path: string; schema?: Record<string, unknown>[]; noindex?: boolean; }
+const { title, description, path, schema = [], noindex = false } = Astro.props;
+const canonical = Astro.site && !noindex ? new URL(path, Astro.site).href : undefined;
+const siteRoot = Astro.site?.origin;
+const organization = { '@type': 'Organization', name: 'Agrotech Consultancy', telephone: '+251928234423', email: 'consultagrotec2020@gmail.com', description: 'Agrotech Consultancy is an agricultural consultancy and business development company dedicated to supporting the growth and success of agricultural input businesses and farming enterprises.', ...(siteRoot ? { '@id': siteRoot + '/#organization', url: siteRoot } : {}) };
+const graph = [organization, ...(siteRoot ? JSON.parse(JSON.stringify(schema).replaceAll('__SITE__', siteRoot)) : [])];
+const structured = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c');
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title} | Agrotech Consultancy</title>
+<meta name="description" content={description} />
+{canonical && <link rel="canonical" href={canonical} />}
+{(!canonical || noindex) && <meta name="robots" content="noindex, nofollow" />}
+<meta property="og:title" content={title + ' | Agrotech Consultancy'} />
+<meta property="og:description" content={description} />
+<meta property="og:type" content="website" />
+{canonical && <meta property="og:url" content={canonical} />}
+<meta name="theme-color" content="#173e2c" />
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/assets/site.css" />
+<script is:inline type="application/ld+json" set:html={structured}></script>
+<script is:inline src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<Header />
+<main id="main"><slot /></main>
+<Footer />
+</body>
+</html>
