@@ -11,3 +11,6 @@ References: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ; https://dr
 - Native details/summary navigation, keyboard focus, active page state, 44px main navigation targets, reduced-motion handling, descriptive links and labels.
 - Current landscape illustration is provisional; approved genuine agricultural photography is still needed. Do not present generated or stock images as actual Agrotech projects.
 - Verify build, routes, desktop/mobile (375px and landscape), accessibility, contrast and inquiry behavior before claiming final design validation.
+
+## Inspiration refinement
+Agri Frontier: distinct service presentations; Avelts: modular corporate layout; Tawi: direct service directory; TaP: clear audience and company positioning. New split hero and asymmetric capability grid. Photography remains pending; retain clearly labeled illustration until licensed or approved imagery is available.
