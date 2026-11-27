@@ -1,2 +1,2 @@
 # Agrotech Consultancy
-Corporate agricultural consultancy website. English-first, static HTML, responsive design. Official branding and domain pending client confirmation.
+Static multi-page site, no dependencies. Publish `public/` with Cloudflare Pages. Local preview: `python -m http.server 8000 --directory public`. Contact form opens the user's email app; no server submission or database is configured. Official logo, photos, domain, analytics and verified email backend are pending. Replace the provisional canonical hostname throughout after connecting the final domain.

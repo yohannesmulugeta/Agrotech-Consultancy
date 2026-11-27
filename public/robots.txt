@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agrotech-consultancy.pages.dev/sitemap.xml
