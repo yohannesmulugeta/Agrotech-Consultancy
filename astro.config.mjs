@@ -1,4 +1,4 @@
 import { defineConfig } from 'astro/config';
-// Optional: set SITE_URL only when the approved public domain is known.
-const site = process.env.SITE_URL;
-export default defineConfig({ output: 'static', ...(site ? { site } : {}) });
+const githubPages = process.env.GITHUB_PAGES === 'true';
+const site = githubPages ? 'https://yohannesmulugeta.github.io' : process.env.SITE_URL;
+export default defineConfig({ output: 'static', base: githubPages ? '/Agrotech-Consultancy' : '/', ...(site ? { site } : {}) });

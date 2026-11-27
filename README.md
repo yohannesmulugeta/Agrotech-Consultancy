@@ -1,6 +1,6 @@
 # Agrotech Consultancy
 
-GitHub-only development of an Astro static website. No hosting adapter, automatic deployment or Cloudflare connection is configured in this repository.
+Astro static website configured for GitHub Pages. No Cloudflare connection or hosting adapter is configured.
 
 ## Local development
 Requires Node.js 22.12+ (a supported current LTS is recommended).
@@ -17,6 +17,9 @@ npm test
 npm run preview
 ```
 
+## GitHub Pages
+Enable Settings → Pages → Source → GitHub Actions if not enabled. The deployment workflow builds, tests and publishes `dist/` from main. Expected public URL: https://yohannesmulugeta.github.io/Agrotech-Consultancy/.
+
 ## Structure
 - `src/pages/` — corporate pages and services
 - `src/layouts/BaseLayout.astro` — shared HTML and SEO metadata
@@ -26,5 +29,5 @@ npm run preview
 ## Before any future release
 - Confirm logo, photography, company details and domain.
 - The contact form currently opens the visitor's email application; no backend is configured.
-- Set the environment variable SITE_URL to the confirmed public website origin before building for public indexing. Until configured, pages use noindex and robots.txt disallows crawling.
-- Confirm email delivery, mobile layout, accessibility and analytics. No deployment should be made without approval.
+- GitHub Pages builds use the repository subpath and GitHub Pages URL. For any future custom domain, update the deployment configuration and canonical URLs. Local builds remain noindex.
+- Confirm email delivery, mobile layout, accessibility and analytics. GitHub Pages is the approved deployment target.

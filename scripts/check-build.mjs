@@ -7,7 +7,7 @@ for(const path of expected){
  const file = join(root,path); assert.ok(existsSync(file), 'Missing '+path);
  const html = readFileSync(file,'utf8'); assert.equal((html.match(/<h1[ >]/gi)||[]).length,1,'Heading '+path);
  assert.ok(!html.includes('agrotech-consultancy.pages.dev'),'Old hosting URL '+path);
- for(const m of html.matchAll(/(?:href|src)="(\/[^\"#?]*)(?:[?#][^\"]*)?"/g)) {const p=m[1];assert.ok(existsSync(join(root,p))||existsSync(join(root,p,'index.html')), 'Broken link '+path+' -> '+p);}
+ for(const m of html.matchAll(/(?:href|src)="(\/[^\"#?]*)(?:[?#][^\"]*)?"/g)) {const prefix = process.env.GITHUB_PAGES === 'true' ? '/Agrotech-Consultancy' : ''; const raw=m[1]; if(prefix) assert.ok(raw.startsWith(prefix+'/'), 'Missing base path '+raw); const p=prefix ? raw.slice(prefix.length) : raw;assert.ok(existsSync(join(root,p))||existsSync(join(root,p,'index.html')), 'Broken link '+path+' -> '+p);}
 }
 assert.ok(existsSync(join(root,'robots.txt')));assert.ok(existsSync(join(root,'sitemap.xml')));
 console.log('Verified '+expected.length+' pages, internal links, and SEO endpoints.');
