@@ -5,7 +5,7 @@ interface Props { title: string; description: string; path: string; schema?: Rec
 const { title, description, path, schema = [], noindex = false } = Astro.props;
 const canonical = Astro.site && !noindex ? new URL(import.meta.env.BASE_URL.replace(/\/$/, '') + path, Astro.site).href : undefined;
 const siteRoot = Astro.site ? Astro.site.origin + import.meta.env.BASE_URL.replace(/\/$/, '') : undefined;
-const organization = { '@type': 'Organization', name: 'Agrotech Consultancy', telephone: '+251928234423', email: 'consultagrotec2020@gmail.com', description: 'Agrotech Consultancy is an agricultural consultancy and business development company dedicated to supporting the growth and success of agricultural input businesses and farming enterprises.', ...(siteRoot ? { '@id': siteRoot + '/#organization', url: siteRoot, logo: siteRoot + '/assets/logo-full.svg' } : {}) };
+const organization = { '@type': 'Organization', name: 'Globe Agro Consultancy', address: { '@type': 'PostalAddress', addressCountry: 'ET' }, slogan: 'Supporting Growth, Creating Opportunities.', description: 'Globe Agro Consultancy is an agricultural consultancy and business development company dedicated to supporting the growth and success of agricultural input businesses and farming enterprises.', ...(siteRoot ? { '@id': siteRoot + '/#organization', url: siteRoot, logo: siteRoot + '/assets/logo-full.svg' } : {}) };
 const graph = [organization, ...(siteRoot ? JSON.parse(JSON.stringify(schema).replaceAll('__SITE__', siteRoot)) : [])];
 const structured = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c');
 ---
@@ -14,11 +14,11 @@ const structured = JSON.stringify({ '@context': 'https://schema.org', '@graph': 
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>{title} | Agrotech Consultancy</title>
+<title>{title} | Globe Agro Consultancy</title>
 <meta name="description" content={description} />
 {canonical && <link rel="canonical" href={canonical} />}
 {(!canonical || noindex) && <meta name="robots" content="noindex, nofollow" />}
-<meta property="og:title" content={title + ' | Agrotech Consultancy'} />
+<meta property="og:title" content={title + ' | Globe Agro Consultancy'} />
 <meta property="og:description" content={description} />
 <meta property="og:type" content="website" />
 {canonical && <meta property="og:url" content={canonical} />}

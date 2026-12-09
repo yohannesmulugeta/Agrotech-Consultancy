@@ -1,6 +1,6 @@
 # Stock photography
 
-Real illustrative stock photographs sourced from Pexels, not photographs of Agrotech staff, facilities or projects. Pexels license: https://www.pexels.com/license/. Images currently served from Pexels CDN with responsive widths; replace with approved locally hosted copies when available.
+Real illustrative stock photographs sourced from Pexels, not photographs of Globe Agro staff, facilities or projects. Pexels license: https://www.pexels.com/license/. Images currently served from Pexels CDN with responsive widths; replace with approved locally hosted copies when available.
 
 - hero: Expansive cultivated farmland seen from above — https://www.pexels.com/photo/aerial-photography-of-agricultural-field-7457211/
 - about: Farmers cultivating crops in a green field — https://www.pexels.com/photo/african-farmers-working-in-lush-green-field-31472079/
