@@ -20,3 +20,8 @@ h1,h2{font-family:var(--display);font-weight:400;letter-spacing:-.045em;line-hei
 
 /* Agro-Bridge profile update: preserve existing brand and responsive layout. */
 .hero-landscape{aspect-ratio:4/3;max-height:560px}.hero-message h1{font-size:clamp(2.5rem,3.7vw,3.6rem);max-width:22ch;line-height:1.07}.provided-photo-inputs{object-fit:contain;background:#fff}.photo-about .provided-photo-about{object-position:center 65%}.photo-band .provided-photo-about{object-position:center 62%}.farm-support-photo{margin-top:28px;aspect-ratio:16/9}.approach-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:32px 0 0;padding:0;gap:20px}.approach-steps li{border-top:2px solid var(--gold);padding:18px 0 0}.approach-steps h3{margin:12px 0 8px}.approach-steps p{font-size:14px}.provided-photo-registration{object-position:50% 48%}@media(max-width:800px){.hero-landscape{aspect-ratio:16/10}.approach-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.approach-steps{grid-template-columns:1fr;gap:14px}.hero-message h1{font-size:clamp(2.18rem,8.5vw,2.95rem)}}
+
+.footer-phone{font-weight:700;font-variant-numeric:tabular-nums;color:#fff}.contact-phone{font-variant-numeric:tabular-nums;color:var(--green)}.contact-grid .actions{margin-top:22px}
+
+/* Official Agro-Bridge wordmark */
+.nav .brand{padding-block:2px}.nav .brand-logo{width:222px}.footgrid .brand{background:#fff;border-radius:4px;padding:10px;width:fit-content;max-width:100%}.footgrid .brand-logo{width:230px;max-width:100%;height:auto}@media(max-width:1150px){.nav .brand-logo{width:205px}}@media(max-width:700px){.nav .brand-logo{width:185px;max-width:58vw}}
