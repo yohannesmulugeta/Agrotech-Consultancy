@@ -1,4 +1,4 @@
-# Globe Agro editorial design system
+# Agro-Bridge editorial design system
 
 Source-informed manual review using UI UX Pro Max's published design-system and pre-delivery guidance; its generator was not executed in this environment.
 
@@ -9,8 +9,8 @@ References: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ; https://dr
 - Georgia serif display, native system sans body (no external font network dependency). Replace with approved typography only after visual testing.
 - Avoid repetitive card grids, floating badges, invented claims, unnecessary decoration, generic slogans, hover-only actions, excessive animation.
 - Native details/summary navigation, keyboard focus, active page state, 44px main navigation targets, reduced-motion handling, descriptive links and labels.
-- Current landscape illustration is provisional; approved genuine agricultural photography is still needed. Do not present generated or stock images as actual Globe Agro projects.
+- The supplied profile reference photographs and illustrations are locally hosted for review; verify publication rights. Do not present generated or stock images as actual Agro-Bridge projects.
 - Verify build, routes, desktop/mobile (375px and landscape), accessibility, contrast and inquiry behavior before claiming final design validation.
 
 ## Inspiration refinement
-Agri Frontier: distinct service presentations; Avelts: modular corporate layout; Tawi: direct service directory; TaP: clear audience and company positioning. New split hero and asymmetric capability grid. Photography remains pending; retain clearly labeled illustration until licensed or approved imagery is available.
+Agri Frontier: distinct service presentations; Avelts: modular corporate layout; Tawi: direct service directory; TaP: clear audience and company positioning. New split hero and asymmetric capability grid. Supplied images replace external stock dependencies in the review copy.

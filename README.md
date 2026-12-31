@@ -1,4 +1,4 @@
-# Globe Agro Consultancy
+# Agro-Bridge Consultancy
 
 Astro static website configured for GitHub Pages. No Cloudflare connection or hosting adapter is configured.
 

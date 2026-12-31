@@ -1,47 +1,62 @@
 export const photos = {
   "hero": {
-    "id": 7457211,
-    "alt": "Expansive cultivated farmland seen from above",
-    "source": "https://www.pexels.com/photo/aerial-photography-of-agricultural-field-7457211/"
+    "file": "green-farmland.webp",
+    "width": 800,
+    "height": 533,
+    "alt": "Expansive green cultivated fields with orderly rows"
   },
   "about": {
-    "id": 31472079,
-    "alt": "Farmers cultivating crops in a green field",
-    "source": "https://www.pexels.com/photo/african-farmers-working-in-lush-green-field-31472079/"
+    "file": "farm-rows.webp",
+    "width": 736,
+    "height": 1308,
+    "alt": "Tractor in rows of green crops beneath a clear sky"
   },
   "registration": {
-    "id": 8851407,
-    "alt": "Scientist examining plant samples in a laboratory",
-    "source": "https://www.pexels.com/photo/woman-doing-experiment-in-laboratory-8851407/"
+    "file": "regulatory-compliance.webp",
+    "width": 800,
+    "height": 800,
+    "alt": "Illustration of regulatory compliance, policies and standards"
   },
   "inputs": {
-    "id": 7782153,
-    "alt": "Gloved hands holding seed packets",
-    "source": "https://www.pexels.com/photo/person-in-green-gloves-holding-pack-of-pea-seeds-7782153/"
+    "file": "agri-technologies.webp",
+    "width": 769,
+    "height": 754,
+    "alt": "Agricultural technology and crop-input illustration"
   },
   "business": {
-    "id": 5673481,
-    "alt": "Business professionals reviewing documents at a table",
-    "source": "https://www.pexels.com/photo/diverse-businesspeople-discussing-documents-at-table-in-office-5673481/"
+    "file": "business-meeting.webp",
+    "width": 736,
+    "height": 946,
+    "alt": "Business strategy meeting with a presentation screen"
   },
   "import": {
-    "id": 24244232,
-    "alt": "Shipping containers and cargo handling equipment at a port",
-    "source": "https://www.pexels.com/photo/aerial-view-of-containers-and-machinery-in-a-port-24244232/"
+    "file": "crop-field.webp",
+    "width": 736,
+    "height": 736,
+    "alt": "Cultivated field illustrating agricultural market opportunities"
   },
   "technical": {
-    "id": 34411687,
-    "alt": "Farmer examining crops in a field in Nigeria",
-    "source": "https://www.pexels.com/photo/african-farmer-inspecting-crops-in-field-34411687/"
+    "file": "farm-tractor.webp",
+    "width": 1024,
+    "height": 1024,
+    "alt": "Tractor working between crop rows in a field"
   },
   "contact": {
-    "id": 8297652,
-    "alt": "Professionals reviewing documents during a meeting",
-    "source": "https://www.pexels.com/photo/business-people-discussing-about-documents-8297652/"
+    "file": "business-meeting.webp",
+    "width": 736,
+    "height": 946,
+    "alt": "Business meeting around a conference table"
   },
   "commitment": {
-    "id": 5806539,
-    "alt": "Green cultivated fields in sunlight",
-    "source": "https://www.pexels.com/photo/agricultural-field-with-green-plants-on-farm-in-sunlight-5806539/"
+    "file": "grain-field.webp",
+    "width": 559,
+    "height": 549,
+    "alt": "A field of mature grain crops"
+  },
+  "farmCrop": {
+    "file": "cereal-field.webp",
+    "width": 683,
+    "height": 1024,
+    "alt": "Healthy cereal crops growing in a field beneath a blue sky"
   }
 } as const;
